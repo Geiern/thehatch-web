@@ -1,0 +1,6 @@
+# Chanel and Murphy output
+.designpoliti/
+.funksjonspoliti/
+murphy-ut/
+node_modules/
+package-lock.json
